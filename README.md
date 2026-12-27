@@ -43,3 +43,22 @@ Currently developing and expanding the lab.
 Further exercises will include DHCP, Group Policy
 troubleshooting, file sharing, permissions and
 Windows security administration.
+
+## Latest Lab Work – DNS and Group Policy Troubleshooting
+
+Further practical work covering DNS configuration, network connectivity, domain controller discovery and Group Policy investigation.
+
+**Documentation:**
+- [DNS and Group Policy Troubleshooting](Documentation/08-DNS-and-Group-Policy-Troubleshooting.md)
+
+**Evidence:**
+- [Active Directory Lab Screenshots](Screenshots/Active-Directory/)
+
+Topics covered:
+- Troubleshooting incorrect DNS A record registration.
+- Verifying internal network connectivity.
+- Testing DNS resolution and domain controller discovery.
+- Investigating Default Domain Policy processing.
+- Configuring domain account lockout settings.
+
+*Note: Group Policy processing remains under investigation and is documented as an outstanding issue.*
